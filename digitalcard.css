@@ -1,0 +1,24 @@
+body {
+    margin: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.image {
+    width: 150px;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0px auto;
+    text-align: center;
+    background-color: #bde0fe;
+    color: #283618;
+    border-bottom: 7px solid #dda15e;
+    border-top: 7px solid #dda15e;
+    border-right: 7px solid #003049;
+    border-left: 7px solid #003049;
+    border-radius: 20px;
+}
